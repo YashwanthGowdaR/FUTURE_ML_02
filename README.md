@@ -62,7 +62,37 @@ TF-IDF Feature Extraction (unigrams + bigrams, 5000 features)
 
 ---
 
-## Results
+## Models Chosen
+
+### Category Classifier — Logistic Regression (84.9% accuracy)
+Chosen as the best model for classifying tickets into 8 categories.
+Logistic Regression handles multi-class problems well and produces interpretable results via TF-IDF feature weights.
+
+| Model | Category Accuracy |
+|---|---|
+| **Logistic Regression ✅ (chosen)** | **84.9%** |
+| Linear SVM | 84.8% |
+| Random Forest | 84.0% |
+| Naive Bayes | 77.2% |
+
+### Priority Classifier — Linear SVM (95.8% accuracy)
+Chosen as the best model for assigning priority levels (High / Medium / Low).
+Linear SVM excels at finding sharp decision boundaries — ideal for priority where urgency keywords create clear separations.
+
+| Model | Priority Accuracy |
+|---|---|
+| Logistic Regression | 93.9% |
+| Random Forest | 94.0% |
+| **Linear SVM ✅ (chosen)** | **95.8%** |
+| Naive Bayes | 78.6% |
+
+### Feature Extraction — TF-IDF Vectorizer
+Converts raw cleaned text into 5,000 numerical features using unigrams + bigrams.
+Both classifiers above use this as their input representation.
+
+---
+
+## Full Results Comparison
 
 | Model | Category Accuracy | Priority Accuracy |
 |---|---|---|
